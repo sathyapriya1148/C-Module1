@@ -14,8 +14,18 @@ If x is equal to y, print "X is equal to Y".
 If x is not equal to y, print "X is NOT equal to Y".
 
 ## Program
-Add  CODE Here
+```
+a=int(input())
+if a%2==0:
+    print("EVEN")
+else:
+    print("ODD")
+```
 
 ## Output
+<img width="1032" height="258" alt="Screenshot 2026-12-20 152004" src="https://github.com/user-attachments/assets/7786a0b5-565f-4162-85ff-043413328880" />
 
 ## Result
+Successfully wrote a Python program to check whether the given number is even or odd using if...else statements.
+
+
